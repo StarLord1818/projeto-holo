@@ -303,22 +303,20 @@ main {
  */
  .botoes {
     margin: 20px auto 0px auto;
-    width: 90%;
+    width: 95%;
     height: 150px;
     display: flex;
     flex-flow: row;
     align-items: center;
-    gap: 5px;
-    padding: 20px;
+    gap: 6px;
  }
  .anterior, .voltar, .proximo {
     height: 100px;
-    width: 200px;
+    width: 100%;
     display: flex;
     flex-flow: column;
     font-family: var(--Textos2);
     border-radius: 5px;
-  
  }
  .anterior:hover, .proximo:hover {
     transition-duration: .5s;
