@@ -288,7 +288,7 @@ main {
     /* background-position: center calc(50% + var(--parallax-y, 0px)); */
     background-repeat: no-repeat;
     width: 99%;
-    height: 333px;
+    height: 400px;
     background-color:var(--Muted-Red);
     margin: auto;
     margin-bottom: 30px;
@@ -316,119 +316,70 @@ main {
     text-align: center;
 
 }
-
-
-
-
-
-/* 
-.navegacao-personagens {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr 1fr;
-    gap: 8px;
-    width: 95%;
-    margin: 30px auto;
-    background-color: var(--Warm-Brown);
-}
-
-.btn-personagem {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    gap: 5px;
-
-    padding: 15px 5px;
-    border-radius: 8px;
-
-    background: var(--Parchment);
-    color: var(--Deep-Brown);
-    text-decoration: none;
-    font-family: var(--Textos2);
-}
-
-.btn-personagem.voltar {
-    background: var(--Leather-Brown);
-    color: var(--Soft-Ivory);
-} */
  .botoes {
     margin: 20px auto 0px auto;
-    background-color: red;
     width: 90%;
     height: 150px;
     display: flex;
     flex-flow: row;
     align-items: center;
-    gap: 10px;
+    gap: 5px;
     padding: 10px;
  }
-
  .anterior, .voltar, .proximo {
     height: 100px;
     width: 200px;
     display: flex;
     flex-flow: column;
-
+    font-family: var(--Textos2);
+    border-radius: 5px;
  }
- .anterior, .voltar, .proximo h3 {
+ .anterior:hover, .proximo:hover {
+    transition-duration: .5s;
+    background-color: var(--Leather-Brown);
+    color: var(--Light-Cream);
+ }
+.anterior:hover .material-symbols-outlined,
+.proximo:hover .material-symbols-outlined {
+    color: var(--Light-Cream) !important;
+    transition: color .5s;
+}
+.voltar:hover {
+    transition-duration: .5s;
+    background-color: var(--Parchment);
+    color: var(--Leather-Brown);
+}
+.voltar:hover .material-symbols-outlined {
+    color: var(--Leather-Brown) !important;
+}
+ .anterior, .voltar, .proximo, h3 {
     text-align: center;
-    
+    font-family: var(--Textos2);
  }
- .anterior, .voltar, .proximo p {
+ .anterior, .voltar, .proximo, p {
     font-size: 1em;
     text-align: center;
-    
+    font-family: var(--Titulos);
  }
  .anterior {
     background-color: var(--Parchment);
+    color: var(--Leather-Brown);
+    font-weight: bolder;
  }
  .voltar {
     background-color: var(--Leather-Brown);
+    color: var(--Light-Cream);
+    font-weight: bolder;
  }
  .proximo {
     background-color: var(--Parchment);
+    color: var(--Leather-Brown);
+    font-weight: bolder;
  }
  .material-symbols-outlined {
     margin: auto;
     justify-content: center;
  }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /*
 =============================
             FOOTER
