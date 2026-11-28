@@ -136,7 +136,7 @@ nav {
 */
 main {
     background-color: var(--Warm-Brown);
-    height: 2800px;
+    /* height: 2800px; */
 }
 .hero {
      background-image:linear-gradient(to left,
@@ -261,17 +261,6 @@ main {
     height: 275;
     border-radius: 10px;
 }
-/* .divpersonalidade {
-    border-radius: 10px;
-    background-image: url("Imagens/landscape9.jpg");
-    background-size: cover;
-    background-position: center;
-    background-color: var(--Deep-Brown);
-    height: 275px;
-    width: 100%;
-    margin: auto;
-    align-self: center; 
-} */
 .imagemrelacoes {
     background-image: url("Imagens/landscape18.png");
     background-size: 154%;
@@ -320,7 +309,7 @@ main {
     flex-flow: row;
     align-items: center;
     gap: 5px;
-    padding: 10px;
+    padding: 20px;
  }
  .anterior, .voltar, .proximo {
     height: 100px;
@@ -329,6 +318,7 @@ main {
     flex-flow: column;
     font-family: var(--Textos2);
     border-radius: 5px;
+  
  }
  .anterior:hover, .proximo:hover {
     transition-duration: .5s;
