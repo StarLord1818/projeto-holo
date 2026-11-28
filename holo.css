@@ -288,7 +288,7 @@ main {
     /* background-position: center calc(50% + var(--parallax-y, 0px)); */
     background-repeat: no-repeat;
     width: 99%;
-    height: 400px;
+    height: 345px;
     background-color:var(--Muted-Red);
     margin: auto;
     margin-bottom: 30px;
@@ -316,6 +316,11 @@ main {
     text-align: center;
 
 }
+ /* 
+===================================
+    CONFIG. BOTÃO DE NAVEGAÇÃO
+===================================
+ */
  .botoes {
     margin: 20px auto 0px auto;
     width: 90%;
