@@ -136,13 +136,13 @@ nav {
 */
 main {
     background-color: var(--Warm-Brown);
-    height: 3000px;
+    height: 2800px;
 }
 .hero {
      background-image:linear-gradient(to left,
     transparent 5%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/holo20.png");
     background-color: var(--Muted-Red);
-    background-size: 188%;
+    background-size: 189%;
     background-position: center;
     background-repeat: no-repeat;
     height: 400px;
@@ -167,7 +167,7 @@ main {
 }
 .holo {
     background-color: var(--Muted-Red);
-    height: 690px;
+    /* height: 690px; */
     width: 95%;
     margin: 20px auto 0px auto;
     border-radius: 10px;
@@ -274,12 +274,12 @@ main {
 } */
 .imagemrelacoes {
     background-image: url("Imagens/landscape18.png");
-    background-size: 155%;
+    background-size: 154%;
     background-position: center;
-    /* background-position: center calc(50% + var(--parallax-y, 0px)); */
+    background-position: center calc(50% + var(--parallax-y, 0px));
     background-repeat: no-repeat;
     width: 99%;
-    height: 345px;
+    height: 250px;
     background-color:var(--Muted-Red);
     margin: auto;
     margin-bottom: 30px;
