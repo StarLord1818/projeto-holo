@@ -45,7 +45,7 @@ const mobileNavbar = new MobileNavbar (
 
 mobileNavbar.init();
 
-const imagensParallax = document.querySelectorAll("#imagem1, #imagem2, #imagem3, #imagemholo, .imagemrelacoes");
+const imagensParallax = document.querySelectorAll("#imagem1, #imagem2, #imagem3, #imagemholo, .imagemrelacoes, #imagemlawrence, #imagemnora");
 
 function atualizarParallax() {
     imagensParallax.forEach(imagem => {
