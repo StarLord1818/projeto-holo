@@ -140,10 +140,10 @@ main {
 }
 .hero {
      background-image:linear-gradient(to left,
-    transparent 5%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/lawrence1.jpg");
+    transparent 1%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/lawrence6.jpg");
     background-color: var(--Muted-Red);
-    background-size: 189%;
-    background-position: center;
+    background-size: cover;
+    background-position: 50% .1%;
     background-repeat: no-repeat;
     height: 400px;
     
@@ -165,15 +165,15 @@ main {
     margin: 0;
     text-align: left;
 }
-.holo {
+.lawrence {
     background-color: var(--Muted-Red);
-    /* height: 690px; */
     width: 95%;
     margin: 20px auto 0px auto;
     border-radius: 10px;
     padding-top: 10px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.603);
 }
-.holo  h2 {
+.lawrence h2 {
     text-align: center;
     padding: 0px;
     font-size: 2em;
@@ -183,9 +183,10 @@ main {
     margin: 5px auto 10px auto;
     border-radius: 5px;
     font-family: var(--Textos2);
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.507);
 }
-#imagemholo {
-    background-image: url("Imagens/holo2.jpg");
+#imagemlawrence {
+    background-image: url("Imagens/lawrence1.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center calc(50% + var(--parallax-y, 0px));
@@ -194,7 +195,7 @@ main {
     height: 300px;
     border-radius: 10px;
 }
-.holo p {
+.lawrence p {
     padding: 20px 0px;
     color: var(--Parchment);
     width: 90%;
@@ -262,13 +263,13 @@ main {
     border-radius: 10px;
 }
 .imagemrelacoes {
-    background-image: url("Imagens/landscape18.png");
+    background-image: url("Imagens/landscape19.jpg");
     background-size: 154%;
     background-position: center;
     background-position: center calc(50% + var(--parallax-y, 0px));
     background-repeat: no-repeat;
     width: 99%;
-    height: 250px;
+    height: 310px;
     background-color:var(--Muted-Red);
     margin: auto;
     margin-bottom: 30px;
@@ -317,6 +318,7 @@ main {
     flex-flow: column;
     font-family: var(--Textos2);
     border-radius: 5px;
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.616);
  }
  .anterior:hover, .proximo:hover {
     transition-duration: .5s;

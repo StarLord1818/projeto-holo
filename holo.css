@@ -167,11 +167,11 @@ main {
 }
 .holo {
     background-color: var(--Muted-Red);
-    /* height: 690px; */
     width: 95%;
     margin: 20px auto 0px auto;
     border-radius: 10px;
     padding-top: 10px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.603);
 }
 .holo  h2 {
     text-align: center;
@@ -183,6 +183,7 @@ main {
     margin: 5px auto 10px auto;
     border-radius: 5px;
     font-family: var(--Textos2);
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.507);
 }
 #imagemholo {
     background-image: url("Imagens/holo2.jpg");
@@ -214,7 +215,7 @@ main {
     width: 80%;
     margin: 10px auto;
     border-radius: 5px;
-    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.568);
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.507);
 }
 .cabecalho-secao {
     width: 90%;
@@ -239,13 +240,12 @@ main {
 .personalidade {
     background-color: var(--Leather-Brown
     );
-    /* height: 815px; */
     flex-flow: column;
     padding: 10px;
     width: 95%;
     margin: 20px auto;
     border-radius: 10px;
-    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.603);
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.507);
 }
 .personalidade > p {
     margin: auto;
@@ -317,6 +317,7 @@ main {
     flex-flow: column;
     font-family: var(--Textos2);
     border-radius: 5px;
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.616);
  }
  .anterior:hover, .proximo:hover {
     transition-duration: .5s;
