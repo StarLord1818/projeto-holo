@@ -169,7 +169,7 @@ main {
     text-align: left;
 }
 .lawrence {
-    background-color: var(--Muted-Red);
+    background-color: #805238;
     width: 95%;
     margin: 20px auto 0px auto;
     border-radius: 10px;
@@ -197,6 +197,8 @@ main {
     width: 90%;
     height: 300px;
     border-radius: 10px;
+    height: 250px;
+    border: 1px solid var(--Wheat-Gold);
 }
 .lawrence p {
     padding: 20px 0px;
@@ -267,7 +269,7 @@ main {
 }
 .imagemrelacoes {
     background-image: url("Imagens/landscape19.jpg");
-    background-size: 154%;
+    background-size: 199%;
     background-position: center;
     background-position: center calc(50% + var(--parallax-y, 0px));
     background-repeat: no-repeat;
@@ -278,6 +280,7 @@ main {
     margin-bottom: 30px;
     border-radius: 10px;
     box-shadow: inset 3px 3px 3px rgba(0, 0, 0, 0.493);
+    
 }
 .relacoes {
     background-color: var(--Leather-Brown);

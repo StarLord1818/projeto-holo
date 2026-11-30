@@ -169,7 +169,7 @@ main {
     text-align: left;
 }
 .nora {
-    background-color: var(--Muted-Red);
+    background-color: #62623B;
     width: 95%;
     margin: 20px auto 0px auto;
     border-radius: 10px;
@@ -197,6 +197,8 @@ main {
     width: 90%;
     height: 300px;
     border-radius: 10px;
+    height: 250px;
+    border: 1px solid var(--Wheat-Gold);
 }
 .nora p {
     padding: 20px 0px;
@@ -267,7 +269,7 @@ main {
 }
 .imagemrelacoes {
     background-image: url("Imagens/nora12.png");
-    background-size: 154%;
+    background-size: 195%;
     background-position: center;
     background-position: center calc(50% + var(--parallax-y, 0px));
     background-repeat: no-repeat;
