@@ -169,7 +169,7 @@ main {
     text-align: left;
 }
 .lawrence {
-    background-color: #805238;
+    background-color: var(--Deep-Brown);
     width: 95%;
     margin: 20px auto 0px auto;
     border-radius: 10px;

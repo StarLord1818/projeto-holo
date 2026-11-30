@@ -34,9 +34,7 @@
     box-sizing: border-box;
 }
 
-a {
-    -webkit-tap-highlight-color: transparent;
-}
+
 
 body {
     width: 100%;
