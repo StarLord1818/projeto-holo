@@ -137,7 +137,7 @@ nav {
 */
 main {
     background-color: var(--Olive-Green);
-    height: 3000px;
+    height: 8000px;
 }
 .hero {
     background-image:linear-gradient(to bottom,
@@ -336,7 +336,7 @@ main {
     align-items: center;
     gap: 15px;
     margin: 20px auto 0px auto;
-    background-color: var(--Muted-Red);
+    background-color: var(--Leather-Brown);
     width: 90%;
     padding-bottom: 10px;
     border-radius: 10px;
@@ -374,6 +374,130 @@ main {
     font-family: var(--Titulos);
     color: var(--Parchment);
     padding-top: 10px;
+ }
+ .temas {
+    color: var(--Parchment);
+    font-size: 3em;
+    font-family: var(--Titulos);
+    text-align: center;
+    margin-top: 30px;
+ }
+ .temasparagrafos {
+    color: var(--Parchment);
+    font-size: 2em;
+    font-family: var(--Textos2);
+    margin: auto;
+    width: 90%;
+    text-align: center;
+ }
+ .sectioncomercio {
+    background-color: var(--Leather-Brown);
+    width: 95%;
+    margin: 20px auto 0px auto;
+    padding: 20px;
+    border-radius: 10px;
+ }
+ #titulocomercio {
+    color: var(--Parchment);
+    font-family: var(--Titulos);
+    font-size: 2em;
+    text-align: center;
+    
+ }
+ #imagemcomercio {
+    background-image: url("Imagens/temas1.png");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100%;
+    margin: auto;
+    border-radius: 10px;
+    
+ }
+ 
+ #paragrafocomercio {
+    border-radius: 10px;
+    background-color: var(--Parchment);
+    color: var(--Leather-Brown);
+    font-family: var(--Textos2);
+    font-size: 1.9em;
+    text-align: center;
+    padding: 10px;
+    font-weight: bolder;
+    margin-top: 20px;
+ }
+
+ .sectionconfianca {
+    background-color: var(--Leather-Brown);
+    width: 95%;
+    margin: 20px auto 0px auto;
+    padding: 20px;
+    border-radius: 10px;
+ }
+ #tituloconfianca {
+    color: var(--Parchment);
+    font-family: var(--Titulos);
+    font-size: 2em;
+    text-align: center;
+    
+ }
+ #imagemconfianca {
+    background-image: url("Imagens/temas1.png");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100%;
+    margin: auto;
+    border-radius: 10px;
+    
+ }
+ 
+ #paragrafoconfianca {
+    border-radius: 10px;
+    background-color: var(--Parchment);
+    color: var(--Leather-Brown);
+    font-family: var(--Textos2);
+    font-size: 1.9em;
+    text-align: center;
+    padding: 10px;
+    font-weight: bolder;
+    margin-top: 20px;
+ }
+ .sectiontradicoes {
+    background-color: var(--Leather-Brown);
+    width: 95%;
+    margin: 20px auto 0px auto;
+    padding: 20px;
+    border-radius: 10px;
+ }
+ #titulotradicoes {
+    color: var(--Parchment);
+    font-family: var(--Titulos);
+    font-size: 2em;
+    text-align: center;
+    
+ }
+ #imagemtradicoes {
+    background-image: url("Imagens/temas1.png");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100%;
+    margin: auto;
+    border-radius: 10px;
+    
+ }
+ 
+ #paragrafotradicoes {
+    border-radius: 10px;
+    background-color: var(--Parchment);
+    color: var(--Leather-Brown);
+    font-family: var(--Textos2);
+    font-size: 1.9em;
+    text-align: center;
+    padding: 10px;
+    font-weight: bolder;
+    margin-top: 20px;
  }
 /*
 =============================
