@@ -137,31 +137,185 @@ nav {
 */
 main {
     background-color: var(--Olive-Green);
+    height: 3000px;
 }
 .hero {
-    background-image: url("Imagens/landscape18.png");
+    background-image:linear-gradient(to bottom,
+    transparent 1%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/landscape22.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+
+    /* background-size: 300%;
+    background-position: 63% 40%;
+    background-attachment: fixed; */
     height: 500px;
+    flex-direction: column;
     display: flex;
-    flex-flow: column;
     align-items: center;
-    justify-content: end;
-    gap: 20px;
+    justify-content: flex-end;
+
     color: var(--Parchment);
 }
+.hero-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 20px;
+}
 .hero h1 {
-    font-size: 2.3em;
+    font-size: 2.1em;
     font-family: var(--Titulos);
+    font-weight: bolder;
+}
+.ornamento-inferior {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 280px;
+    color: var(--Antique-Gold);
+    font-size: 20px;
+}
+.linha {
+    height: 1px;
+    background-color: var(--Antique-Gold);
+    flex: 1;
 }
 .hero p {
-    font-size: 1.8em;
+    font-size: 1.5em;
     font-family: var(--Textos2);
+    font-weight: bold;
+}
+.conheca {
+    background-color: var(--Leather-Brown);
+    margin: 20px auto 0px auto;
+    width: 95%;
+    padding: 10px;
+    border-radius: 10px;
+}
+.obra {
     text-align: center;
+    font-family: var(--Titulos);
+    font-size: 2em;
+    color: var(--Parchment);
+    margin: 10px 0px;
+}
+.spice {
+    text-align: center;
+    font-family: var(--Titulos);
+    font-size: 1.6em;
+    font-weight: bolder;
+    color: var(--Wheat-Gold);
+}
+.textoconheca {
+    background-color: var(--Parchment);
+    width: 100%;
+    margin: 10px auto 0px auto;
+    border-radius: 5px;
     
 }
+.textoconheca p {
+    text-align: center;
+    font-size: 1.9em;
+    font-family: var(--Textos2);
+    font-weight: bolder;
+    color: var(--Leather-Brown);
+    
+}
+.galeria {
+    width: 100%;
+    overflow: hidden;
+    margin: 20px 0px;
+}
+
+.galeria-track {
+    display: flex;
+    width: max-content;
+    animation: spin 40s linear infinite;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding-right: 1em;
+    flex-shrink: 0;
+    width: max-content;
+}
+
+.cardgaleria {
+    flex: 0 0 5em;
+    height: 7.4em;
+    padding: 1em;
+    background-color: var(--Muted-Red);
+    font-size: 3rem;
+    border-radius: .2em;
+    background-repeat: no-repeat;
+}
+ .foto1{
+    background-image: url("Imagens/volume1.png");
+    background-size: 100%;
+ }
+ .foto2{
+    background-image: url("Imagens/volume2.png");
+    background-size: 100%;
+ }
+ .foto3{
+    background-image: url("Imagens/volume3.png");
+    background-size: 100%;
+ }
+ .foto4{
+    background-image: url("Imagens/volume4.png");
+    background-size: 100%;
+ }
+ .foto5{
+    background-image: url("Imagens/volume5.png");
+    background-size: 100%;
+ }
+ .foto6{
+    background-image: url("Imagens/volume6.png");
+    background-size: 100%;
+ }
+ .foto7{
+    background-image: url("Imagens/volume7.png");
+    background-size: 100%;
+ }
+ .foto8{
+    background-image: url("Imagens/volume8.png");
+    background-size: 100%;
+ }
+ .foto9{
+    background-image: url("Imagens/volume9.png");
+    background-size: 100%;
+ }
+ .foto10{
+    background-image: url("Imagens/volume10.png");
+    background-size: 105%;
+ }
+ .foto11{
+    background-image: url("Imagens/volume11.png");
+    background-size: 100%;
+ }
+ .foto12{
+    background-image: url("Imagens/volume12.png");
+    background-size: 100%;
+ }
+ .foto13{
+    background-image: url("Imagens/volume13.png");
+    background-size: 100%;
+ }
+ .foto14{
+    background-image: url("Imagens/volume14.png");
+    background-size: 100%;
+ }
+ .foto15{
+    background-image: url("Imagens/volume15.png");
+    background-size: 100%;
+ }
 /*
 =============================
             FOOTER
@@ -199,7 +353,7 @@ footer p {
         transform: translateX(0);
     }
     to {
-        transform: translateX(-100%);
+        transform: translateX(-50%);
     }
  }
 
