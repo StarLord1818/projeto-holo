@@ -267,13 +267,14 @@ main {
     border-radius: 10px;
 }
 .imagemrelacoes {
-    background-image: url("Imagens/landscape18.png");
-    background-size: 154%;
+    /* background-image: url("Imagens/landscape18.png"); */
+    background-image: url("Imagens/Holo23.png");
+    background-size: 177%;
     background-position: center;
     background-position: center calc(50% + var(--parallax-y, 0px));
     background-repeat: no-repeat;
     width: 99%;
-    height: 250px;
+    height: 300px;
     background-color:var(--Muted-Red);
     margin: auto;
     margin-bottom: 30px;

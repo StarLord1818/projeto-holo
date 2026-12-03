@@ -137,11 +137,11 @@ nav {
 */
 main {
     background-color: var(--Olive-Green);
-    height: 7000px;
+    padding-bottom: 30px;
 }
 .hero {
     background-image:linear-gradient(to bottom,
-    transparent 1%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/landscape22.jpg");
+    transparent 1%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/Holo29.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -149,7 +149,7 @@ main {
     /* background-size: 300%;
     background-position: 63% 40%;
     background-attachment: fixed; */
-    height: 500px;
+    height: 600px;
     flex-direction: column;
     display: flex;
     align-items: center;
@@ -391,7 +391,7 @@ main {
     text-align: center;
  }
  .sectioncomercio {
-    background-color: var(--Leather-Brown);
+    background-color:  var(--Muted-Red);
     width: 95%;
     margin: 20px auto 0px auto;
     padding: 20px;
@@ -502,23 +502,28 @@ main {
  }
  .divimagem {
     background-image: url("Imagens/holo22.jpg");
-    background-position: center;
-    background-size: cover;
-    height: 300px;
+    background-position: 90% calc(40% + var(--parallax-y, 0px));
+    /* background-position: 90% 40%; */
+    background-size: 200%;
+    background-repeat: no-repeat;
+    height: 370px;
     margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--Wheat-Gold);
  }
  .projeto {
-    
     background-color: var(--Parchment);
     width: 95%;
     margin: 10px auto 0px auto;
     padding: 10px;
+    border-radius: 10px;
  }
  .tituloprojeto {
     text-align: center;
     font-size: 2em;
     font-family: var(--Titulos);
     color: var(--Leather-Brown);
+   
  }
  .h2projeto {
     text-align: center;
@@ -527,14 +532,18 @@ main {
     color: var(--Leather-Brown);
  }
  .divprojeto {
-    text-align: center;
+   
     padding-top: 20px;
     background-color: var(--Leather-Brown);
+    border-radius: 10px;
  }
  .paragrafoprojeto {
     color: var(--Parchment);
-    font-size: 1.5em;
+    font-size: 1.6em;
     font-family: var(--Textos2);
+    font-weight: bolder;
+    text-align: center;
+    padding: 0px 10px 10px 10px;
  }
 /*
 =============================
@@ -546,6 +555,7 @@ footer {
     padding: 35px;
     box-shadow: 0px 5px 10px 5px rgba(0, 0, 0, 0.712);
     text-align: center;
+    
 }
 footer a {
     display: block;

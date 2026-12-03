@@ -148,7 +148,7 @@ main {
     justify-content: flex-end;
     align-items: center;
     background-image:linear-gradient(to bottom,
-    transparent 5%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/holo11\(2\).jpg");
+    transparent 5%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/holo11\(2\).jpg"); 
     background-size: 190.4%;
     background-attachment: fixed;
     background-position: 60% top;
