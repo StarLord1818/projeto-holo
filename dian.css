@@ -189,7 +189,7 @@ main {
     box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.507);
 }
 #imagemdian{
-    background-image: url("Imagens/dian10.jpg");
+    background-image: url("Imagens/dian5.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center calc(50% + var(--parallax-y, 0px));
@@ -267,7 +267,7 @@ main {
     border-radius: 10px;
 }
 .imagemrelacoes {
-    background-image: url("Imagens/dian11.jpg");
+    background-image: url("Imagens/dian2.jpg");
     background-size: 125%;
     background-position: center;
     background-position: center calc(50% + var(--parallax-y, 0px));

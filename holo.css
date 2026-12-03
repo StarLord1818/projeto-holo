@@ -145,7 +145,7 @@ main {
      background-image:linear-gradient(to left,
     transparent 5%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/holo20.png");
     background-color: var(--Muted-Red);
-    background-size: 189%;
+    background-size: 199%;
     background-position: center;
     background-repeat: no-repeat;
     height: 400px;
@@ -190,7 +190,7 @@ main {
 }
 #imagemholo {
     background-image: url("Imagens/holo21.jpg");
-    background-size: 158%;
+    background-size: 166%;
     background-repeat: no-repeat;
     background-position: center calc(50% + var(--parallax-y, 0px));
     margin: auto;
