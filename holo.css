@@ -268,8 +268,8 @@ main {
 }
 .imagemrelacoes {
     /* background-image: url("Imagens/landscape18.png"); */
-    background-image: url("Imagens/Holo23.png");
-    background-size: 177%;
+    background-image: url("Imagens/landscape18.png");
+    background-size: 158%;
     background-position: center;
     background-position: center calc(50% + var(--parallax-y, 0px));
     background-repeat: no-repeat;
