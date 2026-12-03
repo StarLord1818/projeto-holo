@@ -137,7 +137,7 @@ nav {
 */
 main {
     background-color: var(--Olive-Green);
-    height: 8000px;
+    height: 7000px;
 }
 .hero {
     background-image:linear-gradient(to bottom,
@@ -439,10 +439,10 @@ main {
     font-family: var(--Titulos);
     font-size: 2em;
     text-align: center;
-    
+    margin-top: 20px;
  }
  #imagemconfianca {
-    background-image: url("Imagens/temas1.png");
+    background-image: url("Imagens/temas2.png");
     background-size: cover;
     background-position: center;
     height: 300px;
@@ -475,10 +475,11 @@ main {
     font-family: var(--Titulos);
     font-size: 2em;
     text-align: center;
+    margin-top: 20px;
     
  }
  #imagemtradicoes {
-    background-image: url("Imagens/temas1.png");
+    background-image: url("Imagens/temas3.png");
     background-size: cover;
     background-position: center;
     height: 300px;
@@ -498,6 +499,42 @@ main {
     padding: 10px;
     font-weight: bolder;
     margin-top: 20px;
+ }
+ .divimagem {
+    background-image: url("Imagens/lands.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+    margin-bottom: 10px;
+ }
+ .projeto {
+    
+    background-color: var(--Parchment);
+    width: 95%;
+    margin: 10px auto 0px auto;
+    padding: 10px;
+ }
+ .tituloprojeto {
+    text-align: center;
+    font-size: 2em;
+    font-family: var(--Titulos);
+    color: var(--Leather-Brown);
+ }
+ .h2projeto {
+    text-align: center;
+    font-family: var(--Textos2);
+    font-size: 2em;
+    color: var(--Leather-Brown);
+ }
+ .divprojeto {
+    text-align: center;
+    padding-top: 20px;
+    background-color: var(--Leather-Brown);
+ }
+ .paragrafoprojeto {
+    color: var(--Parchment);
+    font-size: 1.5em;
+    font-family: var(--Textos2);
  }
 /*
 =============================

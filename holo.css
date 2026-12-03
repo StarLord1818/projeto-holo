@@ -169,7 +169,7 @@ main {
     text-align: left;
 }
 .holo {
-    background-color: var(--Muted-Red);
+    background-color: #853b2f;
     width: 95%;
     margin: 20px auto 0px auto;
     border-radius: 10px;
@@ -189,12 +189,12 @@ main {
     box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.507);
 }
 #imagemholo {
-    background-image: url("Imagens/holo2.jpg");
-    background-size: cover;
+    background-image: url("Imagens/holo21.jpg");
+    background-size: 158%;
     background-repeat: no-repeat;
     background-position: center calc(50% + var(--parallax-y, 0px));
     margin: auto;
-    width: 90%;
+    width: 95%;
     height: 300px;
     border-radius: 10px;
     height: 250px;
