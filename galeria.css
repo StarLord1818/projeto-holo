@@ -191,6 +191,79 @@ main {
     font-family: var(--Textos2);
     font-weight: bolder;
 }
+.imagens {
+    column-count: 2;
+    column-gap: 5px;
+    margin-top: 10px;
+}
+img {
+    margin: auto;
+    display: block;
+    width: 95%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.432);
+}
+/* .wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 200px;
+    gap: .5rem;
+
+    grid-template-areas: 
+        " header header header header"
+        "main  main  main  aside"
+    ;
+}
+#header {
+    grid-area: header;
+    background-color: blueviolet;
+}
+#main {
+    grid-area: main;
+}
+aside {
+    grid-area: aside;
+    background-color: red;
+}
+footer {
+    grid-area: footer;
+}
+.mural {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 8px;
+    gap: 12px;
+}
+
+
+
+.item {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+
+.alta {
+    grid-row: span 22;
+}
+
+.media {
+    grid-row: span 17;
+}
+
+.baixa {
+    grid-row: span 12;
+} */
 /*
 =============================
             FOOTER
