@@ -196,6 +196,7 @@ main {
     width: 95%;
     padding: 10px;
     border-radius: 10px;
+     box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.466);
 }
 .obra {
     text-align: center;
@@ -341,6 +342,7 @@ main {
     padding-bottom: 10px;
     border-radius: 10px;
     border: 1px solid var(--Wheat-Gold);
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.466);
  }
  .divbotoes {
     width: 80%;
@@ -350,13 +352,21 @@ main {
     text-align: center;
  }
  .divbotoes h3 {
-    font-size: 1.4em;
+    font-size: 1.8em;
     font-family: var(--Titulos);
+ }
+ .subtexto {
+    text-align: center;
+    padding-top: 5px;
+    font-size: 1.5em;
+    font-weight: bolder;
+    font-family: var(--Textos2);
  }
  .divparagrafo {
     font-family: var(--Textos2);
-    font-size: 1.4em;
+    font-size: 1.8em;
  }
+
  .autor, .ambientacao {
     background-color: var(--Leather-Brown);
     border-radius: 10px;
@@ -372,8 +382,12 @@ main {
  .bastidores {
     font-size: 2em;
     font-family: var(--Titulos);
-    color: var(--Parchment);
-    padding-top: 10px;
+    color: var(--Leather-Brown);
+    background-color: var(--Parchment);
+    margin-top: 15px;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.466);
  }
  .temas {
     color: var(--Parchment);
@@ -498,13 +512,7 @@ main {
     font-weight: bolder;
     margin-top: 20px;
  }
- .subtexto {
-    text-align: center;
-    padding-top: 5px;
-    font-size: 1.2em;
-    font-weight: bolder;
-    font-family: var(--Textos2);
- }
+ 
  .divimagem {
     background-image: url("Imagens/holo22.jpg");
     background-position: 90% calc(40% + var(--parallax-y, 0px));
@@ -522,13 +530,13 @@ main {
     margin: 10px auto 0px auto;
     padding: 10px;
     border-radius: 10px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.466);
  }
  .tituloprojeto {
     text-align: center;
     font-size: 2em;
     font-family: var(--Titulos);
     color: var(--Leather-Brown);
-   
  }
  .h2projeto {
     text-align: center;
@@ -537,7 +545,6 @@ main {
     color: var(--Leather-Brown);
  }
  .divprojeto {
-   
     padding-top: 20px;
     background-color: var(--Leather-Brown);
     border-radius: 10px;
