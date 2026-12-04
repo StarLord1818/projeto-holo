@@ -139,10 +139,11 @@ nav {
 */
 main {
     background-color: var(--Warm-Brown);
+    height: 4000px;
 }
 .hero {
     background-image:linear-gradient(to bottom,
-    transparent 1%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/Holo29.jpg");
+    transparent 1%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/galeria5.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -155,7 +156,6 @@ main {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-
     color: var(--Parchment);
 }
 .hero-conteudo {
@@ -167,11 +167,30 @@ main {
     padding: 20px;
 }
 .hero h1 {
-    font-size: 2.1em;
+    font-size: 2.3em;
     font-family: var(--Titulos);
     font-weight: bolder;
 }
-
+.ornamento-inferior {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 280px;
+    color: var(--Antique-Gold);
+    font-size: 20px;
+}
+.linha {
+    height: 1px;
+    background-color: var(--Antique-Gold);
+    flex: 1;
+}
+.galeriaparagrafo {
+    font-size: 1.9em;
+    font-family: var(--Textos2);
+    font-weight: bolder;
+}
 /*
 =============================
             FOOTER
