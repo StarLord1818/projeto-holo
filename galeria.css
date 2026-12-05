@@ -139,7 +139,7 @@ nav {
 */
 main {
     background-color: var(--Warm-Brown);
-    height: 4000px;
+    
 }
 .hero {
     background-image:linear-gradient(to bottom,
@@ -195,6 +195,7 @@ main {
     column-count: 2;
     column-gap: 5px;
     margin-top: 10px;
+    padding-bottom: 20px;
 }
 img {
     margin: auto;
