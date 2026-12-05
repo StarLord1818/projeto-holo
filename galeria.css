@@ -146,12 +146,13 @@ main {
     transparent 1%, rgba(43, 24, 15, 0.9) 100%),url("Imagens/galeria5.jpg");
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: center;
+    background-position: bottom;
+    background-attachment: fixed;
 
     /* background-size: 300%;
     background-position: 63% 40%;
     background-attachment: fixed; */
-    height: 600px;
+    height: 650px;
     flex-direction: column;
     display: flex;
     align-items: center;
