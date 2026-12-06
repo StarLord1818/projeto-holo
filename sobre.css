@@ -145,7 +145,6 @@ main {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-
     /* background-size: 300%;
     background-position: 63% 40%;
     background-attachment: fixed; */
@@ -154,7 +153,6 @@ main {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-
     color: var(--Parchment);
 }
 .hero-conteudo {
