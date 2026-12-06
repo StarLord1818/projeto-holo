@@ -455,7 +455,8 @@ main {
     margin-top: 20px;
  }
  #imagemconfianca {
-    background-image: url("Imagens/temas2.png");
+    /* background-image: url("Imagens/temas2.png"); */
+    background-image: url("Imagens/galeria18.png");
     background-size: cover;
     background-position: center;
     height: 300px;

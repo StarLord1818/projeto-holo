@@ -17,18 +17,40 @@ class MobileNavbar {
 }
     handleClick() {
         this.navList.classList.toggle(this.activeClass);
+
         this.mobileMenu.classList.toggle(this.activeClass);
+
         document.body.classList.toggle("menu-open");
+
         this.animateLinks()
+
         this.mobileMenu.setAttribute(
     "aria-expanded",
     this.navList.classList.contains(this.activeClass)
         );
     }
 
+    handleLinkClick() {
+    this.navList.classList.remove(this.activeClass);
+    this.mobileMenu.classList.remove(this.activeClass);
+
+    document.body.classList.remove("menu-open");
+
+    this.navLinks.forEach(link => {
+        link.style.animation = "";
+    });
+
+    this.mobileMenu.setAttribute("aria-expanded", "false");
+}
     addClickEvent() {
-        this.mobileMenu.addEventListener("click", this.handleClick);
-    }
+    this.mobileMenu.addEventListener("click", this.handleClick);
+
+    this.navLinks.forEach(link => {
+        link.addEventListener("click", () => {
+            this.handleLinkClick();
+        });
+    });
+}
     init () {
         if (this.mobileMenu) {
             this.addClickEvent();
