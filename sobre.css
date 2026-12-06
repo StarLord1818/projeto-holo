@@ -463,9 +463,7 @@ main {
     width: 100%;
     margin: auto;
     border-radius: 10px;
-    
  }
- 
  #paragrafoconfianca {
     border-radius: 10px;
     background-color: var(--Parchment);

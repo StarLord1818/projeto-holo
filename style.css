@@ -180,6 +180,9 @@ h1 {
     width: 300px;
     margin: 5px auto 10px auto;
 }
+#ornamentohero {
+    margin: 0px auto 20px auto;
+}
 .ornamento::before, .ornamento::after {
     content: "";
     flex: 1;
@@ -489,29 +492,6 @@ h2 {
     margin-top: 10px;
     box-shadow: inset 2px 2px 12px 2px rgba(0, 0, 0, 0.507);
 }
-#cenarios {
-    position: relative;
-    border: 2px solid var(--Antique-Gold);
-    padding: 8px;
-}
-#cenarios {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: fit-content;
-    margin: 30px auto;
-    padding: 12px 22px;
-    background-color: var(--Deep-Brown);
-    color: var(--Parchment);
-    font-family: var(--Textos2);
-    font-size: 1.3em;
-    text-decoration: none;
-    border: 2px double var(--Antique-Gold);
-    outline-offset: 4px;
-    transition: .3s ease;
-}
 #cenarios:hover {
     background-color: var(--Leather-Brown);
     box-shadow: 0 5px 12px rgba(43, 24, 15, 0.25);
@@ -521,26 +501,30 @@ h2 {
     transform: translateX(4px);
 }
 #cenarios {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
     width: fit-content;
     margin: 25px auto 0;
-    background-color: var(--Leather-Brown);
-    text-align: center;
-    font-size: 1.5em;
     padding: 10px;
+    background-color: var(--Leather-Brown);
     color: var(--Parchment);
+    font-family: var(--Textos2);
+    font-size: 1.5em;
+    text-align: center;
     text-decoration: none;
+    border: 2px double var(--Antique-Gold);
     border-radius: 10px;
+    outline-offset: 4px;
+    transition: .3s ease;
 }
 .icone-cenario {
     color: var(--Parchment);
     font-size: 28px;
     line-height: 1;
 }
-
 .icone-cenario {
     color: var(--Parchment);
     font-size: 25px;
