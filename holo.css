@@ -131,6 +131,8 @@ nav {
     text-transform: none;
     letter-spacing: normal;
     font-feature-settings: 'liga';
+    margin: auto;
+    justify-content: center;
 }
 /* 
 ======================
@@ -367,10 +369,10 @@ main {
     color: var(--Leather-Brown);
     font-weight: bolder;
  }
- .material-symbols-outlined {
+ /* .material-symbols-outlined {
     margin: auto;
     justify-content: center;
- }
+ } */
 /*
 =============================
             FOOTER
@@ -514,9 +516,7 @@ footer p {
     display: flex;
     align-items: center;  
     }
-    .material-symbols-outlined {
-        display: none;
-    }
+    
     header {
         width: 80%;
         margin: auto;
@@ -616,37 +616,22 @@ footer p {
         text-align: center;
         font-family: var(--Titulos);
     }
-    /* .botoes > .voltar {
-        width: 100%;
-    } */
     .voltar  {
-        /* width: 80%; */
         flex-basis: 690px;
     } 
     .anterior .material-symbols-outlined {
-        font-size: 60px;
+        font-size: 50px;
     }
     .voltar .material-symbols-outlined {
-        font-size: 60px;
+        font-size: 50px;
     }
     .proximo .material-symbols-outlined {
-        font-size: 60px;
+        font-size: 50px;
     }
-
-
-
-
-
-
-
-
-
-
-
- .material-symbols-outlined {
-    margin: auto;
-    justify-content: center;
- }
+    .material-symbols-outlined {
+        margin: auto;
+        justify-content: center;
+    }
      footer {
         display: block;
         width: 80%;
