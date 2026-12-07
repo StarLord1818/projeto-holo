@@ -139,7 +139,6 @@ nav {
 */
 main {
     background-color: var(--Warm-Brown);
-    /* height: 2800px; */
 }
 .hero {
      background-image:linear-gradient(to left,
@@ -176,7 +175,7 @@ main {
     padding-top: 10px;
     box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.603);
 }
-.holo  h2 {
+.holo h2 {
     text-align: center;
     padding: 0px;
     font-size: 2em;
@@ -404,106 +403,6 @@ footer p {
     background-color: var(--Parchment);
     margin: 20px auto;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 @keyframes spin {
     from {
         transform: translateX(0);
@@ -520,7 +419,6 @@ footer p {
         opacity: 0;
         transform: translateX(50px);
     }
-
     to {
         opacity: 1;
         transform: translateX(0);
@@ -579,4 +477,202 @@ footer p {
     .nav-list.active {
         transform: translateX(0);
     }
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+    main {
+        width: 90%;
+    }
+}
+@media (min-width: 1200px) {
+    body {
+        background-color: #70452D;
+    }
+    header {
+        width: 90%;
+        margin: auto;
+    }
+    main {
+        width: 80%;
+        margin: auto;
+    }
+    .nav-list li {
+        margin: 0px;
+        padding: 0px;
+    }
+     .nav-list .menu {
+        font-size: 1.2m;
+        
+    }
+    nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 45px;
+    }
+    .nav-list {
+    display: flex;
+    align-items: center;  
+    }
+    .material-symbols-outlined {
+        display: none;
+    }
+    header {
+        width: 80%;
+        margin: auto;
+    
+    }
+    .logo {
+        font-size: 2.2em;
+    }
+    .hero {
+        background-size: 100%;
+        height: 600px;
+    }
+    .hero h1 {
+        font-size: 3.5em;
+        margin-left: 50px;
+        
+    }
+    .hero p {
+        font-size: 2.3em;
+        margin-left: 50px;
+    }
+    .holo {
+        width: 80%;
+    }
+    .holo h2{
+        font-size: 2.6em;
+        width: 50%;
+        margin-top: 20px;
+    }
+    #imagemholo{
+       height: 550px;
+       width: 80%;
+    }
+    .holo p {
+        font-size: 2em;
+        width: 80%;
+    }
+    .personalidade {
+        width: 80%;
+    }
+    .titulosh2 {
+        font-size: 2.6em;
+        width: 50%;
+    }
+    .personalidade p {
+        font-size: 2em;
+        width: 80%;
+    }
+    .personalidade img {
+        width: 100%;
+        margin: auto;
+        display: block;
+    }
+    .imagemrelacoes {
+        background-size: 100%;
+        width: 95%;
+        height: 630px;
+    }
+    .relacoes {
+        width: 80%;
+    }
+    #textorelacoes {
+        width: 95%;
+        margin: auto;
+    }
+    #textorelacoes p {
+        font-size: 2em;
+    }
+   .botoes {
+    margin: 20px auto 0px auto;
+    width: 75%; 
+    height: 200px;
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    gap: 10px;
+    
+    }
+    .anterior, .voltar, .proximo {
+        height: 150px;
+        width: 100%;
+        display: flex;
+        flex-flow: column;
+        font-family: var(--Textos2);
+        border-radius: 5px;
+        box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.377);
+        text-decoration: none;
+        margin: auto;
+        justify-content: flex-end;
+    }
+    .anterior, .voltar, .proximo, h3 {
+        text-align: center;
+        font-family: var(--Textos2);
+    }
+    .anterior, .voltar, .proximo, p {
+        font-size: 1.3em;
+        text-align: center;
+        font-family: var(--Titulos);
+    }
+    /* .botoes > .voltar {
+        width: 100%;
+    } */
+    .voltar  {
+        /* width: 80%; */
+        flex-basis: 690px;
+    } 
+    .anterior .material-symbols-outlined {
+        font-size: 60px;
+    }
+    .voltar .material-symbols-outlined {
+        font-size: 60px;
+    }
+    .proximo .material-symbols-outlined {
+        font-size: 60px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+ .material-symbols-outlined {
+    margin: auto;
+    justify-content: center;
+ }
+     footer {
+        display: block;
+        width: 80%;
+        margin: auto;
+        padding: 0px;
+    }
+    footer a {
+        font-size: 3em;
+        font-weight: 530;
+    }
+    .footer-conteudo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 70px;
+        width: fit-content;
+        margin: 0 auto;
+    }
+    .footer-texto {
+        font-size: 1.2em;
+    }
+    .linha-footer {
+        width: 2px;
+        height: 100px;
+        background-color: var(--Parchment);
+        flex-shrink: 0;
+    }
+
 }
