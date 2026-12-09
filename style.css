@@ -1116,9 +1116,14 @@ footer p {
 
     .hero-cenario-direita {
         position: absolute;
-        inset: 0;
-        z-index: 0;
+        /* inset: 0; */
+          top: 0;
+        right: 0;
+        bottom: 0;
+        left: 45%;
 
+        z-index: 0;
+        
         background-image: url("Imagens/landscape23.png");
 
         background-size: cover;
@@ -1140,7 +1145,7 @@ footer p {
                 rgba(43, 24, 15, 0.15),
                 rgba(43, 24, 15, 0.85)
             ),
-            url("Imagens/holo11(2).jpg");
+            url("Imagens/landscape23.png");
 
         background-size: cover;
         background-position: 60% center;
@@ -1170,7 +1175,7 @@ footer p {
         justify-content: center;
     }
     .hero-personagem {
-    transform: translateX(60px);
+    transform: translateX(-50px);
 }
     .hero-personagem img {
         width: 100%;
@@ -1237,8 +1242,8 @@ footer p {
     ================================= */
 
     main {
-        width: 80%;
-        margin: auto;
+        
+        
     }
 
     h2 {
