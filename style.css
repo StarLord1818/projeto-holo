@@ -1123,12 +1123,12 @@ footer p {
         left: 45%;
 
         z-index: 0;
-        
-        background-image: url("Imagens/landscape23.png");
-
+        background-color: var(--Light-Cream);
+        /* background: linear-gradient( 135deg, #fbf2e1 0%, #f3dfb9 55%, #e5c694 100%);  */
+        /* background-image: url("Imagens/galeria27.png");
         background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
+        background-position: left;
+        background-repeat: no-repeat;  */
     }
 
 
@@ -1141,7 +1141,7 @@ footer p {
 
         background-image:
             linear-gradient(
-                to bottom,
+                to left,
                 rgba(43, 24, 15, 0.15),
                 rgba(43, 24, 15, 0.85)
             ),
@@ -1150,7 +1150,7 @@ footer p {
         background-size: cover;
         background-position: 60% center;
         background-repeat: no-repeat;
-        background-attachment: scroll;
+        background-attachment: fixed;
 
         clip-path: polygon(
             0 0,
@@ -1189,16 +1189,13 @@ footer p {
     /* CONTEÚDO */
 
     .hero-conteudo {
-        position: relative;
-        z-index: 3;
+        position: static;
+    width: 43%;
+    max-width: 650px;
+    margin-left: 7%;
 
-        width: 43%;
-        max-width: 650px;
-
-        margin-left: 7%;
-
-        align-items: flex-start;
-        text-align: left;
+    align-items: flex-start;
+    text-align: left;
     }
 
 
@@ -1212,13 +1209,25 @@ footer p {
 
     /* DESCRIÇÃO */
 
-    #textohero {
-        width: 100%;
-        max-width: 600px;
+    /* CONTEÚDO DA ESQUERDA */
 
-        font-size: clamp(1.2rem, 1.6vw, 1.6rem);
-        margin: 20px 0;
-    }
+/* TEXTO NA DIREITA */
+
+#textohero {
+    position: absolute;
+    z-index: 3;
+
+    top: 25%;
+    left: 70%;
+
+    width: 23%;
+    max-width: 450px;
+
+    margin: 0;
+
+    text-align: center;
+    line-height: 1.5;
+}
 
 
     /* ORNAMENTO */
