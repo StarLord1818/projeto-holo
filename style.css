@@ -197,6 +197,9 @@ main {
     flex-flow: column;
     align-items: center;
 }
+.hero-personagem {
+    transform: translateX(-300px);
+}
 h1 {
     text-transform: uppercase;
     font-family: var(--Titulos);
@@ -1036,26 +1039,34 @@ footer p {
 /* TELAS MAIORES */
 
 @media screen and (min-width: 1200px) {
+   
+@media screen and (min-width: 1200px) {
+
     body {
         background-color: #70452D;
     }
-    header {
-        width: 80%;
-        margin: auto;
-    }
+
+    /* =================================
+       HEADER
+    ================================= */
+
     .logo {
         font-size: 2.3em;
     }
+
     .nav-list li {
         margin: 0px 0px 0px 5px;
         padding: 0px;
     }
-     .nav-list .menu {
+
+    .nav-list .menu {
         font-size: 1.2em;
     }
+
     .nav-list .material-symbols-outlined {
         display: none;
     }
+
     nav {
         display: flex;
         justify-content: space-between;
@@ -1063,10 +1074,273 @@ footer p {
         width: 100%;
         padding: 0 45px;
     }
+
     .nav-list {
         display: flex;
-        align-items: center;  
+        align-items: center;
     }
+
+
+    /* =================================
+       HERO
+    ================================= */
+
+    #hero {
+        position: relative;
+        overflow: hidden;
+
+        height: 750px;
+        min-height: 650px;
+
+        background-color: var(--Parchment);
+
+        justify-content: center;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+
+    /* IMAGEM DA DIREITA */
+
+    .hero-cenario-direita {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+
+        background-image: url("Imagens/landscape23.png");
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+
+    /* IMAGEM DA ESQUERDA COM DIAGONAL */
+
+    .hero-fundo {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+
+        background-image:
+            linear-gradient(
+                to bottom,
+                rgba(43, 24, 15, 0.15),
+                rgba(43, 24, 15, 0.85)
+            ),
+            url("Imagens/holo11(2).jpg");
+
+        background-size: cover;
+        background-position: 60% center;
+        background-repeat: no-repeat;
+        background-attachment: scroll;
+
+        clip-path: polygon(
+            0 0,
+            68% 0,
+            45% 100%,
+            0 100%
+        );
+    }
+
+
+    /* IMAGEM DA HOLO */
+
+    .hero-personagem {
+        display: flex;
+
+        position: absolute;
+        z-index: 2;
+
+        height: 95%;
+        width: 45%;
+
+        left: 48%;
+        bottom: 0;
+
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .hero-personagem img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: contain;
+        object-position: bottom center;
+    }
+
+
+    /* CONTEÚDO */
+
+    .hero-conteudo {
+        position: relative;
+        z-index: 3;
+
+        width: 43%;
+        max-width: 650px;
+
+        margin-left: 7%;
+
+        align-items: flex-start;
+        text-align: left;
+    }
+
+
+    /* TÍTULO */
+
+    #hero h1 {
+        font-size: clamp(3.5rem, 5vw, 5.5rem);
+        line-height: 1.15;
+    }
+
+
+    /* DESCRIÇÃO */
+
+    #textohero {
+        width: 100%;
+        max-width: 600px;
+
+        font-size: clamp(1.2rem, 1.6vw, 1.6rem);
+        margin: 20px 0;
+    }
+
+
+    /* ORNAMENTO */
+
+    #ornamentohero {
+        width: 300px;
+        margin: 5px 0 25px 0;
+    }
+
+
+    /* BOTÃO */
+
+    #botaohero {
+        margin-bottom: 0;
+        padding: 10px 18px;
+    }
+
+
+    /* =================================
+       MAIN
+    ================================= */
+
+    main {
+        width: 80%;
+        margin: auto;
+    }
+
+    h2 {
+        font-size: 3em;
+    }
+
+    #textopersonagem {
+        font-size: 2em;
+    }
+
+    .card::scroll-marker {
+        display: none;
+    }
+
+    .rotulo-mundo {
+        font-size: 2em;
+    }
+
+    #historias {
+        font-size: 3em;
+    }
+
+    .carousel {
+        width: 83%;
+    }
+
+    #textomundo {
+        font-size: 2em;
+        font-weight: 540;
+    }
+
+    #fotos {
+        width: 80%;
+    }
+
+    #cenarios {
+        font-size: 2em;
+    }
+
+    #imagem1,
+    #imagem2,
+    #imagem3 {
+        width: 80%;
+    }
+
+    #imagem1::before {
+        background-image: url("Imagens/landscape5.jpg");
+    }
+
+    #imagem2::before {
+        background-image: url("Imagens/landscape1(2).jpg");
+    }
+
+    .rotulo-galeria {
+        font-size: 2em;
+    }
+
+    #momentos {
+        font-size: 2em;
+        font-weight: 540;
+    }
+
+    .galeria {
+        width: 80%;
+    }
+
+    #linkgaleria {
+        font-size: 2em;
+    }
+
+    #textoholo {
+        font-size: 3em;
+    }
+
+
+    /* =================================
+       FOOTER
+    ================================= */
+
+    footer {
+        display: block;
+        width: 80%;
+        margin: auto;
+        padding: 0px;
+    }
+
+    footer a {
+        font-size: 3em;
+        font-weight: 530;
+    }
+
+    .footer-conteudo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 70px;
+        width: fit-content;
+        margin: 0 auto;
+    }
+
+    .footer-texto {
+        font-size: 1.2em;
+    }
+
+    .linha-footer {
+        width: 2px;
+        height: 100px;
+        background-color: var(--Parchment);
+        flex-shrink: 0;
+    }
+
+}
 
     /* MAIN */
 
@@ -1145,132 +1419,6 @@ footer p {
         font-size: 3em;
     } */
 
-    #hero {
-        height: 750px;
-        min-height: 650px;
-
-        background-color: var(--Parchment);
-
-        justify-content: center;
-        align-items: flex-start;
-
-        text-align: left;
-    }
-
-    /* FUNDO ESCURO COM RECORTE DIAGONAL */
-
-    .hero-fundo {
-        background-size: cover;
-        background-position: 60% center;
-        background-attachment: scroll;
-
-        clip-path: polygon(
-            0 0,
-            68% 0,
-            45% 100%,
-            0 100%
-        );
-    }
-
-    /* IMAGEM DA HOLO */
-
-    .hero-personagem {
-        display: flex;
-
-        position: absolute;
-        z-index: 2;
-
-        height: 95%;
-        width: 45%;
-
-        left: 48%;
-        bottom: 0;
-
-        align-items: flex-end;
-        justify-content: center;
-    }
-
-    .hero-personagem img {
-        width: 100%;
-        height: 100%;
-
-        object-fit: contain;
-        object-position: bottom center;
-    }
-
-    /* CONTEÚDO */
-
-    .hero-conteudo {
-        width: 43%;
-        max-width: 650px;
-
-        margin-left: 7%;
-
-        align-items: flex-start;
-        text-align: left;
-    }
-
-    /* TÍTULO */
-
-    #hero h1 {
-        font-size: clamp(3.5rem, 5vw, 5.5rem);
-        line-height: 1.15;
-    }
-
-    /* DESCRIÇÃO */
-
-    #textohero {
-        width: 100%;
-        max-width: 600px;
-
-        font-size: clamp(1.2rem, 1.6vw, 1.6rem);
-        margin: 20px 0;
-    }
-
-    /* ORNAMENTO */
-
-    #ornamentohero {
-        width: 300px;
-        margin: 5px 0 25px 0;
-    }
-
-    /* BOTÃO */
-
-    #botaohero {
-        margin-bottom: 0;
-        padding: 10px 18px;
-    }
-
-}
-
-    /* FOOTER */
-
-    footer {
-        display: block;
-        width: 80%;
-        margin: auto;
-        padding: 0px;
-    }
-    footer a {
-        font-size: 3em;
-        font-weight: 530;
-    }
-    .footer-conteudo {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 70px;
-        width: fit-content;
-        margin: 0 auto;
-    }
-    .footer-texto {
-        font-size: 1.2em;
-    }
-    .linha-footer {
-        width: 2px;
-        height: 100px;
-        background-color: var(--Parchment);
-        flex-shrink: 0;
-    }
+   7
    
 
